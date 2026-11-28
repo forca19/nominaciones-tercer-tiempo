@@ -43,7 +43,7 @@ export const specialAwards: Award[] = [
   { number: 15, title: 'Huevón del año', nominees: ['Rodri SC', 'Arabe'], icon: '🛋️' },
   { number: 16, title: 'Revelación del año', nominees: ['Juan Manuel', 'Aldo', 'Cosme*', 'Alex'], icon: '🌟' },
   { number: 17, title: 'Decepción', nominees: ['Goats fuera en cuartos', 'Líderes no calificar a liguilla', 'Delfinos fuera en semifinal 2 veces'], icon: '📉' },
-  { number: 18, title: 'Power Ranger', nominees: ['Maclo con la gorda'], icon: '🦸' },
-  { number: 19, title: 'Jugador más tronco', nominees: ['Cesar SC', 'Mario Skellers', 'Adrian'], icon: '🪵' },
-  { number: 20, title: 'Categoría por confirmar', nominees: ['Wicho', 'Fer', 'Profe Santi', 'Muf', 'Santi NM', 'Winnie NM'], icon: '❔', pending: true, note: 'Nombre pendiente de revisión antes de publicar.' },
+  //{ number: 18, title: 'Power Ranger', nominees: ['Maclo con la gorda'], icon: '🦸' },
+  { number: 18, title: 'Jugador más tronco', nominees: ['Cesar SC', 'Mario Skellers', 'Adrian'], icon: '🪵' },
+  { number: 19, title: 'Jugador mas prieto', nominees: ['Wicho', 'Fer', 'Profe Santi', 'Muf', 'Santi NM', 'Winnie NM'], icon: '🖤', pending: true, note: 'Nombre pendiente de revisión antes de publicar.' },
 ];
